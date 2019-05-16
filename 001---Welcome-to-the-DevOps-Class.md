@@ -1,0 +1,2 @@
+# Welcome to the DevOps Class
+Selamat datang teman - teman semuanya, sebelumnya perkenalkan dulu, nama saya Rohman Muhamad, panggil saja Romen. Saya membuat repository ini karena kebutuhan untuk membantu teman yang tertarik dengan DevOps. Melalui repo ini, saya akan menyusun sebuah sylabus sederhana untuk mempelajari DevOps lebih dalam, saya membuka pintu yang sangat lebar untuk teman - teman yang lebih ahli, untuk berkontribusi di repo ini. Silahkan lakukan PR jika berkenan.
